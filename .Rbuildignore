@@ -9,6 +9,6 @@
 ^Rplots[.]pdf$
 ^\.git$
 ^\.github$
-^\.claude$
 ^README\.Rmd$
 ^archive$
+^\.[^/]*$
